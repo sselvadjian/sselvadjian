@@ -8,7 +8,7 @@ I enjoy working with structured datasets, designing SQL-driven analyses, and cre
 
   - Query and analyze data using SQL (CTEs, joins, aggregations, window functions)
   - Clean and transform datasets using Python (Pandas, NumPy)
-  - Build dashboards in Looker Studio and Excel
+  - Build dashboards in Tableau, Power BI, Looker Studio or Excel
   - Develop rule-based models (e.g., churn analysis, risk scoring)
   - Create structured, reproducible analytics workflows
 
